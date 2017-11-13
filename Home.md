@@ -11,3 +11,5 @@ origin/branchの作業を確認したい時は**git pull**だけしよう。
 
 その後，**git branch -a**をして対象branchがあることを確認してから**git pull origin origin/branch**するとうまくできる。
 
+### testを実行するときに出たエラー
+**bundle exec rspec**でマイグレーション関係でエラー -> **bin/rails db:migrate RAILS_ENV=test**で解決。
